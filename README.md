@@ -10,8 +10,7 @@ Study roadmaps, notes, and resources for preparing for the **Anthropic Claude ce
 
 | Certification | Code | Directory | Status |
 | --- | --- | --- | --- |
-| Claude Certified Associate – Foundations | CCAO-F | `associate-foundations/` | Planned |
-| Claude Certified Developer – Foundations | CCDV-F | [`developer-foundations/`](./developer-foundations/) | Roadmap available |
+| Claude Certified Developer – Foundations | CCDV-F | [`developer-foundations/`](./certified-developer-foundations//) | Roadmap available |
 | Claude Certified Developer – Professional | CCDV-P | `developer-professional/` | Planned |
 | Claude Certified Architect – Foundations | CCAR-F | `architect-foundations/` | Planned |
 | Claude Certified Architect – Professional | CCAR-P | `architect-professional/` | Planned |
@@ -23,12 +22,11 @@ Study roadmaps, notes, and resources for preparing for the **Anthropic Claude ce
 ```text
 .
 ├── README.md
-├── developer-foundations/
-│   └── Claude-Certified-Developer-Foundations-Roadmap.md
-├── associate-foundations/
-├── developer-professional/
-├── architect-foundations/
-└── architect-professional/
+├── certified-developer-foundations/
+│   └── certified-developer-foundations-roadmap.md
+├── certified-developer-professional/
+├── certified-architect-foundations/
+└── certified-architect-professional/
 ```
 
 Each certification directory is meant to hold:
@@ -36,7 +34,7 @@ Each certification directory is meant to hold:
 | File | Purpose |
 | --- | --- |
 | `README.md` | Overview of the exam: format, domains, weights, eligibility |
-| `*-Roadmap.md` | Ordered list of Claude Academy courses, with links and a study plan |
+| `*-roadmap.md` | Ordered list of Claude Academy courses, with links and a study plan |
 | `notes/` | Your own study notes, per domain |
 | `projects/` | Hands-on practice projects tied to the exam domains |
 
@@ -72,10 +70,10 @@ These apply broadly across the Claude certifications. Check each directory for t
 
 ---
 
-## Contributing
+<!-- ## Contributing
 
 Corrections and additions are welcome. If an exam guide or course changes, please open an issue or a pull request with a link to the official source.
 
 ## License
 
-Add a license of your choice (for example, MIT for code and CC BY-NC-SA 4.0 for written notes).
+Add a license of your choice (for example, MIT for code and CC BY-NC-SA 4.0 for written notes). -->
